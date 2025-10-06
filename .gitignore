@@ -1,0 +1,51 @@
+# Archivos y directorios específicos del proyecto
+logs/*
+!logs/.gitkeep
+backups/*
+!backups/.gitkeep
+.env
+deriv_stream.log
+*.backup
+*.tmp
+*.old
+
+# Entornos virtuales
+venv/
+env/
+ENV/
+virtualenv/
+.venv/
+.python-version
+
+# Archivos de Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Configuración específica del proyecto
+config_local.py
+.env
+
+# Base de datos
+*.db
+*.sqlite3
+
+# Logs
+*.log
+logs/
+
+# IDE
+.vscode/
+.idea/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Archivos temporales
+*.tmp
+*.bak
